@@ -11,7 +11,7 @@ const PROJECTS = [
     year: '2026',
     lang: 'ITA / ENG',
     mapX: 38, mapY: 88, mapZ: 72,
-    description: 'DISPONIBLE PARA QUIEN HAGA LAS COSAS POR AMOR is the first photobook by Giacomo Riccardi. It follows his journey through Peru at Christmas, from the markets and the landscape to Takanakuy, the ritual fights held in Santo Tomás on 25 December. The title comes from a billboard he photographed on the road, which became the cover. 144 pages, 245 × 215 mm, in an edition of 100 copies, published by JUNKY. Designed with Thomas Trenchard.',
+    description: 'DISPONIBLE PARA QUIEN HAGA LAS COSAS POR AMOR is the first photobook by Giacomo Riccardi. It follows his journey through Peru at Christmas, from the markets and the landscape to Takanakuy, the ritual fights held in Santo Tomás on 25 December. The title comes from a billboard he photographed on the road, which became the cover. 144 pages, 245 × 215 mm, in an edition of 100 copies, published by JUNKY. Designed with Thomas Trenchard. Event photos by @fotacce.',
     videos: [img('PARA QUIEN HAGA/libro-video.mp4')],
     videoPoster: img('PARA QUIEN HAGA/libro-video-poster.webp'),
     cover: img('PARA QUIEN HAGA/libro-01.webp'),
