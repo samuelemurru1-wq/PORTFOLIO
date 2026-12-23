@@ -4,6 +4,71 @@ const img = p => 'assets/' + p;
 // ─── PROJECTS ───
 const PROJECTS = [
   {
+    id: '15',
+    client: 'Visione Telaio',
+    name: 'KIT 01',
+    area: 'Applied Graphics & Kit Design',
+    year: '2026',
+    mapX: 50, mapY: 42, mapZ: 66,
+    description: 'KIT 01 is the first official kit of the Visione Telaio cycling club, produced with Gobik. The jersey is black on black: the outlined logotype runs across the chest, the frame mark covers the back. The words Timeless, Prestige, Timeworn and Velocity, together with a checkered flag, return on shoulders, sleeves and legs. Bib shorts, long sleeve jersey, gilet, arm warmers and socks complete the set. Photography by Giacomo Riccardi.',
+    cover: img('VISIONE TELAIO KIT 01/kit-01.webp'),
+    images: [
+      img('VISIONE TELAIO KIT 01/kit-01.webp'),
+      img('VISIONE TELAIO KIT 01/kit-02.webp'),
+      img('VISIONE TELAIO KIT 01/kit-03.webp'),
+      img('VISIONE TELAIO KIT 01/kit-04.webp'),
+      img('VISIONE TELAIO KIT 01/kit-05.webp'),
+      img('VISIONE TELAIO KIT 01/kit-06.webp'),
+      img('VISIONE TELAIO KIT 01/kit-07.webp'),
+      img('VISIONE TELAIO KIT 01/kit-08.webp'),
+      img('VISIONE TELAIO KIT 01/kit-09.webp'),
+      img('VISIONE TELAIO KIT 01/kit-10.webp'),
+      img('VISIONE TELAIO KIT 01/kit-11.webp'),
+      img('VISIONE TELAIO KIT 01/kit-12.webp'),
+      img('VISIONE TELAIO KIT 01/kit-13.webp'),
+      img('VISIONE TELAIO KIT 01/kit-14.webp'),
+      img('VISIONE TELAIO KIT 01/kit-15.webp'),
+      img('VISIONE TELAIO KIT 01/kit-16.webp'),
+    ]
+  },
+  {
+    id: '16',
+    client: 'Giacomo Riccardi',
+    name: 'PARA QUIEN HAGA LAS COSAS POR AMOR',
+    area: 'Editorial Design',
+    year: '2026',
+    mapX: 38, mapY: 88, mapZ: 72,
+    description: 'DISPONIBLE PARA QUIEN HAGA LAS COSAS POR AMOR is the first photobook by Giacomo Riccardi. It follows his journey through Peru at Christmas, from the markets and the landscape to Takanakuy, the ritual fights held in Santo Tomás on 25 December. The title comes from a billboard he photographed on the road, which became the cover. 144 pages, 245 × 215 mm, in an edition of 100 copies, published by JUNKY. Designed with Thomas Trenchard.',
+    videos: [img('PARA QUIEN HAGA/libro-video.mp4')],
+    cover: img('PARA QUIEN HAGA/libro-01.webp'),
+    images: [
+      img('PARA QUIEN HAGA/libro-01.webp'),
+      img('PARA QUIEN HAGA/libro-02.webp'),
+      img('PARA QUIEN HAGA/libro-03.webp'),
+      img('PARA QUIEN HAGA/libro-04.webp'),
+      img('PARA QUIEN HAGA/libro-05.webp'),
+      img('PARA QUIEN HAGA/libro-06.webp'),
+      img('PARA QUIEN HAGA/libro-07.webp'),
+      img('PARA QUIEN HAGA/libro-08.webp'),
+      img('PARA QUIEN HAGA/libro-09.webp'),
+      img('PARA QUIEN HAGA/libro-10.webp'),
+      img('PARA QUIEN HAGA/libro-11.webp'),
+      img('PARA QUIEN HAGA/libro-12.webp'),
+      img('PARA QUIEN HAGA/libro-13.webp'),
+      img('PARA QUIEN HAGA/libro-14.webp'),
+      img('PARA QUIEN HAGA/libro-15.webp'),
+      img('PARA QUIEN HAGA/libro-16.webp'),
+      img('PARA QUIEN HAGA/libro-17.webp'),
+      img('PARA QUIEN HAGA/libro-18.webp'),
+      img('PARA QUIEN HAGA/libro-19.webp'),
+      img('PARA QUIEN HAGA/libro-20.webp'),
+      img('PARA QUIEN HAGA/libro-21.webp'),
+      img('PARA QUIEN HAGA/libro-22.webp'),
+      img('PARA QUIEN HAGA/libro-23.webp'),
+      img('PARA QUIEN HAGA/libro-24.webp'),
+    ]
+  },
+  {
     id: '01',
     client: 'Visione Telaio',
     name: '"OUR ATTITUDE" x Uniqlo',
@@ -329,6 +394,8 @@ const PROJECTS = [
 // ─── INDEX IMAGES (flat list — 2-3 per project) ───
 const INDEX_IMAGES = [];
 const indexPicks = {
+  '16': ['libro-01.webp', 'libro-14.webp', 'libro-19.webp'],
+  '15': ['kit-01.webp', 'kit-03.webp', 'kit-08.webp'],
   '01': ['project-01.webp', 'project-04.webp', 'project-07.webp'],
   '02': ['project-061.webp', 'project-057.webp', 'project-062.webp'],
   '03': ['project-015.webp', 'project-025.webp', 'project-042.webp'],
@@ -346,6 +413,8 @@ const indexPicks = {
 };
 
 const folderMap = {
+  '16': 'PARA QUIEN HAGA',
+  '15': 'VISIONE TELAIO KIT 01',
   '01': 'VISIONE TELAIO UNIQLO',
   '02': 'VISIONE TELAIO CP COMPANY',
   '03': 'VISIONE TELAIO SOTA',

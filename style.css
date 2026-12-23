@@ -597,6 +597,7 @@ body:has(.info-panel.open) #site-footer {
   overflow: hidden;
   opacity: 0;
   scrollbar-width: none;
+  overflow-anchor: none; /* le foto lazy non devono spostare la galleria mentre si caricano */
   transition:
     max-height 0.6s var(--ease-out),
     opacity 0.35s var(--ease-out);
