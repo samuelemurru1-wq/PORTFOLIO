@@ -16,6 +16,11 @@ const PROJECTS = [
     cover: img('PARA QUIEN HAGA/libro-01.webp'),
     images: [
       img('PARA QUIEN HAGA/libro-01.webp'),
+      img('PARA QUIEN HAGA/evento-01.webp'),
+      img('PARA QUIEN HAGA/evento-02.webp'),
+      img('PARA QUIEN HAGA/evento-03.webp'),
+      img('PARA QUIEN HAGA/evento-04.webp'),
+      img('PARA QUIEN HAGA/evento-05.webp'),
       img('PARA QUIEN HAGA/libro-02.webp'),
       img('PARA QUIEN HAGA/libro-03.webp'),
       img('PARA QUIEN HAGA/libro-04.webp'),
@@ -395,7 +400,7 @@ const PROJECTS = [
 // ─── INDEX IMAGES (flat list — 2-3 per project) ───
 const INDEX_IMAGES = [];
 const indexPicks = {
-  '16': ['libro-01.webp', 'libro-14.webp', 'libro-19.webp'],
+  '16': ['evento-05.webp', 'evento-01.webp', 'evento-04.webp', 'libro-01.webp', 'libro-19.webp'],
   '15': ['kit-01.webp', 'kit-03.webp', 'kit-08.webp'],
   '01': ['project-01.webp', 'project-04.webp', 'project-07.webp'],
   '02': ['project-061.webp', 'project-057.webp', 'project-062.webp'],
