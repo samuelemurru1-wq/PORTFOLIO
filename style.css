@@ -556,7 +556,7 @@ body:has(.info-panel.open) #site-footer {
 .list-head,
 .project-header {
   display: grid;
-  grid-template-columns: var(--list-col1-w, 6%) 17% 36% 1fr 11%;
+  grid-template-columns: var(--list-col1-w, 6%) 2fr 2fr 2fr 1fr 1fr;
   height: var(--bar-h);
   align-items: center;
 }
@@ -780,11 +780,13 @@ img.project-thumb[src$=".svg"] { max-width: 200px; object-fit: contain; object-p
   .project-header {
     grid-template-columns: 12% 1fr 18%;
   }
-  /* Nascondi colonne Project Name e Design Area su mobile */
+  /* Nascondi Client, Design Area e Language su mobile (restano nella scheda aperta) */
   .list-head span:nth-child(3),
   .list-head span:nth-child(4),
+  .list-head span:nth-child(5),
   .project-header span:nth-child(3),
-  .project-header span:nth-child(4) {
+  .project-header span:nth-child(4),
+  .project-header span:nth-child(5) {
     display: none;
   }
 

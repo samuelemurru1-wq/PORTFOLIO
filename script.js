@@ -9,6 +9,7 @@ const PROJECTS = [
     name: 'PARA QUIEN HAGA LAS COSAS POR AMOR',
     area: 'Editorial Design',
     year: '2026',
+    lang: 'ITA / ENG',
     mapX: 38, mapY: 88, mapZ: 72,
     description: 'DISPONIBLE PARA QUIEN HAGA LAS COSAS POR AMOR is the first photobook by Giacomo Riccardi. It follows his journey through Peru at Christmas, from the markets and the landscape to Takanakuy, the ritual fights held in Santo Tomás on 25 December. The title comes from a billboard he photographed on the road, which became the cover. 144 pages, 245 × 215 mm, in an edition of 100 copies, published by JUNKY. Designed with Thomas Trenchard.',
     videos: [img('PARA QUIEN HAGA/libro-video.mp4')],
@@ -52,6 +53,7 @@ const PROJECTS = [
     name: 'KIT 01',
     area: 'Applied Graphics & Kit Design',
     year: '2026',
+    lang: 'ENG',
     mapX: 50, mapY: 42, mapZ: 66,
     description: 'KIT 01 is the first official kit of the Visione Telaio cycling club, produced with Gobik. The jersey is black on black: the outlined logotype runs across the chest, the frame mark covers the back. The words Timeless, Prestige, Timeworn and Velocity, together with a checkered flag, return on shoulders, sleeves and legs. Bib shorts, long sleeve jersey, gilet, arm warmers and socks complete the set. Photography by Giacomo Riccardi.',
     cover: img('VISIONE TELAIO KIT 01/kit-01.webp'),
@@ -80,6 +82,7 @@ const PROJECTS = [
     name: '"OUR ATTITUDE" x Uniqlo',
     area: 'Creative Direction & Graphic Design',
     year: '2024',
+    lang: 'ITA / ENG',
     mapX: 38, mapY: 18, mapZ: 22,
     description: 'UNIQLO and Visione Telaio tell the story of LifeWear product innovation: simple garments designed to improve everyday life. Visione Telaio celebrates Blocktech during the collective\'s first community ride, highlighting its functionality and style. During the Social Ride, Uniqlo presents its innovative Blocktech and the Airism cotton shirt, customized with Visione Telaio\'s design. The event concludes with a DJ set and a curated wine selection by Fischio in Piazzale degli Eroi. The location was brought to life with posters, flags, and graphics by Visione Telaio, creating a vibrant and engaging environment to celebrate style and innovation.',
     videos: [img('VISIONE TELAIO UNIQLO/Definitivo.mp4')],
@@ -124,6 +127,7 @@ const PROJECTS = [
     name: 'CONTRO VENTO',
     area: 'Creative Direction & Graphic Design',
     year: '2025',
+    lang: 'ITA / ENG',
     mapX: 62, mapY: 18, mapZ: 58,
     description: 'In collaboration with Visione Telaio, Orchestra Marchetti, and C.P. Company, we produced a limited-edition jersey by reinterpreting a design originally created by Massimo Osti in the 1970s. The launch took place at Orchestra Marchetti\'s store in Bologna, where visitors received free posters and exclusive access to the new piece. The event then continued with a social ride through the hills of Bologna, culminating in a series of live concerts at Covo Club, one of the city\'s most iconic music venues.',
     cover: img('VISIONE TELAIO CP COMPANY/project-061.webp'),
@@ -144,6 +148,7 @@ const PROJECTS = [
     name: 'Archive Exposition',
     area: 'Applied Graphics',
     year: '2024',
+    lang: 'ENG',
     mapX: 30, mapY: 28, mapZ: 38,
     description: '',
     cover: img('VISIONE TELAIO SOTA/project-015.webp'),
@@ -165,32 +170,12 @@ const PROJECTS = [
     ]
   },
   {
-    id: '04',
-    client: 'Visione Telaio',
-    name: 'Photoshoot',
-    area: 'Creative Direction',
-    year: '2024',
-    mapX: 70, mapY: 82, mapZ: 30,
-    description: '',
-    cover: img('VISIONE TELAIO EDITORIALE/project-014.webp'),
-    images: [
-      img('VISIONE TELAIO EDITORIALE/project-014.webp'),
-      img('VISIONE TELAIO EDITORIALE/project-019.webp'),
-      img('VISIONE TELAIO EDITORIALE/project-022.webp'),
-      img('VISIONE TELAIO EDITORIALE/project-024.webp'),
-      img('VISIONE TELAIO EDITORIALE/project-037.webp'),
-      img('VISIONE TELAIO EDITORIALE/project-046.webp'),
-      img('VISIONE TELAIO EDITORIALE/project-048.webp'),
-      img('VISIONE TELAIO EDITORIALE/project-049.webp'),
-      img('VISIONE TELAIO EDITORIALE/project-088.webp'),
-    ]
-  },
-  {
     id: '05',
     client: 'Visione Telaio',
     name: 'Logo & Icon',
     area: 'Logo Design',
     year: '2023',
+    lang: 'ITA',
     mapX: 85, mapY: 46, mapZ: 15,
     description: 'Visione Telaio was born as a shared idea between Francesco and me, with the goal of creating a digital archive of his bicycle collection. In this initial phase, I focused on creative direction, developing a coherent and innovative visual identity for the project. Over time, our team expanded and, following the first exhibition at Sota, we felt the need to evolve Visione Telaio beyond a simple archive. It gradually transformed into a true cycling club, dedicated to building a strong and engaged community.',
     cover: img('VISIONE TELAIO/project-090.webp'),
@@ -208,6 +193,7 @@ const PROJECTS = [
     name: 'LookBook',
     area: 'Editorial Design',
     year: '2025',
+    lang: 'ENG',
     mapX: 14, mapY: 78, mapZ: 48,
     description: 'The lookbook developed for the second chapter of SOTA, a Rome-based store, presents a collection designed by RF_LL Studio. The editorial project highlights the brand\'s workwear roots, emphasizing the intersection between utilitarian functionality and contemporary aesthetics. Particular attention was given to the object\'s materiality: the cover, printed on silver paper, conveys a refined yet industrial sensibility, while the elastic binding evokes the idea of a work in progress. Together, these choices reinforce the raw, process-oriented character at the core of the collection.',
     cover: img('LOOKBOOK RF_LL/project-026.webp'),
@@ -230,6 +216,7 @@ const PROJECTS = [
     name: 'Chapter 2',
     area: 'Logo Design',
     year: '2024',
+    lang: 'ENG',
     mapX: 88, mapY: 22, mapZ: 34,
     description: 'When Renato asked me to design the logo for the second chapter of Refill Studio in collaboration with Sota, I drew inspiration from Japanese culture and the cotton flower, a key element of the collection made with denim, canvas, and French workwear cotton. The design blends rural Japanese aesthetics with influences from iconic denim brands. I also developed the visual assets, experimenting with different types of paper and transparency effects.',
     cover: img('LOGO DESIGN RF_LL CH2/project-0102.webp'),
@@ -252,6 +239,7 @@ const PROJECTS = [
     name: 'Visual Manual',
     area: 'Visual Identity',
     year: '2025',
+    lang: 'ENG',
     mapX: 80, mapY: 62, mapZ: 78,
     description: 'Luc Lequel entrusted me with the development of the brand\'s visual identity, while keeping the existing logo unchanged. The chosen approach is clean, minimal, and brutalist, with strong visual impact built through a carefully crafted design system. The aesthetic is defined by the exclusive use of black-and-white photography, reinforcing a sense of timeless elegance. Social media layouts are clear, structured, and direct, ensuring a solid visual presence. Additionally, the use of transparencies, grain, and visual distortions in the imagery adds depth and texture, creating a raw yet refined visual language aligned with the brand\'s identity.',
     cover: img('LUC LEQUEL/project-074.webp'),
@@ -278,6 +266,7 @@ const PROJECTS = [
     name: 'Debut Collection',
     area: 'Web Design & Logo Design',
     year: '2026',
+    lang: 'ENG',
     mapX: 88, mapY: 54, mapZ: 85,
     description: 'TATO is an independent fashion label based in Rome, founded with the intention of building a strong visual language around a minimal and precise aesthetic. The brand operates through seasonal drops, combining garment design with a coherent communication system across digital and print. The work on TATO focused on developing the brand\'s digital presence from the overall identity system to the website design and art direction of the collection imagery. The site was conceived as an extension of the garments themselves: a clean, editorial environment that lets the clothes speak without distraction.',
     link: { text: '↳ View site', url: 'https://tatorm.com/' },
@@ -302,6 +291,7 @@ const PROJECTS = [
     name: 'ARCHIVIO ROMANESE',
     area: 'Web Design & Photography',
     year: '2026',
+    lang: 'ITA',
     mapX: 48, mapY: 60, mapZ: 35,
     description: 'Archivio Romanese is a project cataloguing the photographic memory of Romana, a municipality in the province of Sassari with fewer than five hundred inhabitants. Each photograph enters the archive with a record: subject, inscriptions, conservation status, provenance where known. Village football team, family photographs, celebrations, countryside, shops that no longer exist. Material that no institution records, but that continues to circulate in the drawers and albums of those who preserve it. The archive grows through donation. Anyone who holds polaroids, prints or negatives connected to Romana can reach the archive directly for a cataloguing record.',
     link: { text: '↳ View site', url: 'https://archivioromanese.com/' },
@@ -326,6 +316,7 @@ const PROJECTS = [
     name: 'Logo',
     area: 'Logo Design',
     year: '2025',
+    lang: 'ENG',
     mapX: 22, mapY: 80, mapZ: 56,
     description: 'Carboni is an Italian high-end jewelry brand founded by goldsmith and gemologist Carlotta Carboni, with the aim of combining traditional craftsmanship with modern design and natural materials. Each piece is handmade in Italy and made to order, embracing a sustainable and exclusive approach. The visual identity draws inspiration from the technical and material language of high jewelry — from the precision of laboratory sketches and metallurgical studies to the microscopic observation of gemstones and alloys. At the core of the concept lies the geometry that naturally forms within precious stones: crystalline structures, faceting patterns, and internal symmetries become a visual metaphor for craftsmanship, control, and complexity.',
     cover: img('CARBONI/project-038.webp'),
@@ -345,6 +336,7 @@ const PROJECTS = [
     name: 'Logo',
     area: 'Logo Design',
     year: '2026',
+    lang: 'ITA',
     mapX: 65, mapY: 70, mapZ: 82,
     description: '',
     cover: img('ATELIER CORSA/project-012.webp'),
@@ -362,6 +354,7 @@ const PROJECTS = [
     name: 'HOLY CITY',
     area: 'Editorial Design',
     year: '2026',
+    lang: 'ENG',
     mapX: 22, mapY: 50, mapZ: 88,
     description: '',
     cover: img('HOLY CITY/Foto scan holy city/Foto scan holy city.webp'),
@@ -383,6 +376,7 @@ const PROJECTS = [
     name: 'SONO PAZZO DI TE',
     area: 'Applied Graphics',
     year: '2024',
+    lang: 'ITA',
     mapX: 68, mapY: 32, mapZ: 46,
     description: '',
     cover: img('ADIDAS OBD SCIARPE/project-0106.webp'),
@@ -405,7 +399,6 @@ const indexPicks = {
   '01': ['project-01.webp', 'project-04.webp', 'project-07.webp'],
   '02': ['project-061.webp', 'project-057.webp', 'project-062.webp'],
   '03': ['project-015.webp', 'project-025.webp', 'project-042.webp'],
-  '04': ['project-014.webp', 'project-022.webp', 'project-046.webp'],
   '05': ['project-090.webp', 'project-092.webp', 'project-094.webp'],
   '06': ['project-026.webp', 'project-030.webp', 'project-032.webp'],
   '07': ['project-0102.webp', 'project-095.webp', 'project-098.webp'],
@@ -424,7 +417,6 @@ const folderMap = {
   '01': 'VISIONE TELAIO UNIQLO',
   '02': 'VISIONE TELAIO CP COMPANY',
   '03': 'VISIONE TELAIO SOTA',
-  '04': 'VISIONE TELAIO EDITORIALE',
   '05': 'VISIONE TELAIO',
   '06': 'LOOKBOOK RF_LL',
   '07': 'LOGO DESIGN RF_LL CH2',
@@ -1063,7 +1055,7 @@ function buildList() {
     header.className = 'project-header';
     header.innerHTML =
       `<span>[${num}]</span><span>${p.name}</span>` +
-      `<span>${p.client}</span><span>${p.area}</span><span>${p.year}</span>`;
+      `<span>${p.client}</span><span>${p.area}</span><span>${p.lang}</span><span>${p.year}</span>`;
 
     const thumbsOuter = document.createElement('div');
     thumbsOuter.className = 'project-thumbs';
@@ -1085,6 +1077,7 @@ function buildList() {
     if (p.role) metaFields.push(['Role', p.role]);
     metaFields.push(['Categories', p.area]);
     metaFields.push(['Client', p.client]);
+    metaFields.push(['Language', p.lang]);
     metaFields.push(['Year', p.year]);
 
     metaFields.forEach(([label, value]) => {
