@@ -4,34 +4,6 @@ const img = p => 'assets/' + p;
 // ─── PROJECTS ───
 const PROJECTS = [
   {
-    id: '15',
-    client: 'Visione Telaio',
-    name: 'KIT 01',
-    area: 'Applied Graphics & Kit Design',
-    year: '2026',
-    mapX: 50, mapY: 42, mapZ: 66,
-    description: 'KIT 01 is the first official kit of the Visione Telaio cycling club, produced with Gobik. The jersey is black on black: the outlined logotype runs across the chest, the frame mark covers the back. The words Timeless, Prestige, Timeworn and Velocity, together with a checkered flag, return on shoulders, sleeves and legs. Bib shorts, long sleeve jersey, gilet, arm warmers and socks complete the set. Photography by Giacomo Riccardi.',
-    cover: img('VISIONE TELAIO KIT 01/kit-01.webp'),
-    images: [
-      img('VISIONE TELAIO KIT 01/kit-01.webp'),
-      img('VISIONE TELAIO KIT 01/kit-02.webp'),
-      img('VISIONE TELAIO KIT 01/kit-03.webp'),
-      img('VISIONE TELAIO KIT 01/kit-04.webp'),
-      img('VISIONE TELAIO KIT 01/kit-05.webp'),
-      img('VISIONE TELAIO KIT 01/kit-06.webp'),
-      img('VISIONE TELAIO KIT 01/kit-07.webp'),
-      img('VISIONE TELAIO KIT 01/kit-08.webp'),
-      img('VISIONE TELAIO KIT 01/kit-09.webp'),
-      img('VISIONE TELAIO KIT 01/kit-10.webp'),
-      img('VISIONE TELAIO KIT 01/kit-11.webp'),
-      img('VISIONE TELAIO KIT 01/kit-12.webp'),
-      img('VISIONE TELAIO KIT 01/kit-13.webp'),
-      img('VISIONE TELAIO KIT 01/kit-14.webp'),
-      img('VISIONE TELAIO KIT 01/kit-15.webp'),
-      img('VISIONE TELAIO KIT 01/kit-16.webp'),
-    ]
-  },
-  {
     id: '16',
     client: 'Giacomo Riccardi',
     name: 'PARA QUIEN HAGA LAS COSAS POR AMOR',
@@ -40,6 +12,7 @@ const PROJECTS = [
     mapX: 38, mapY: 88, mapZ: 72,
     description: 'DISPONIBLE PARA QUIEN HAGA LAS COSAS POR AMOR is the first photobook by Giacomo Riccardi. It follows his journey through Peru at Christmas, from the markets and the landscape to Takanakuy, the ritual fights held in Santo Tomás on 25 December. The title comes from a billboard he photographed on the road, which became the cover. 144 pages, 245 × 215 mm, in an edition of 100 copies, published by JUNKY. Designed with Thomas Trenchard.',
     videos: [img('PARA QUIEN HAGA/libro-video.mp4')],
+    videoPoster: img('PARA QUIEN HAGA/libro-video-poster.webp'),
     cover: img('PARA QUIEN HAGA/libro-01.webp'),
     images: [
       img('PARA QUIEN HAGA/libro-01.webp'),
@@ -66,6 +39,34 @@ const PROJECTS = [
       img('PARA QUIEN HAGA/libro-22.webp'),
       img('PARA QUIEN HAGA/libro-23.webp'),
       img('PARA QUIEN HAGA/libro-24.webp'),
+    ]
+  },
+  {
+    id: '15',
+    client: 'Visione Telaio',
+    name: 'KIT 01',
+    area: 'Applied Graphics & Kit Design',
+    year: '2026',
+    mapX: 50, mapY: 42, mapZ: 66,
+    description: 'KIT 01 is the first official kit of the Visione Telaio cycling club, produced with Gobik. The jersey is black on black: the outlined logotype runs across the chest, the frame mark covers the back. The words Timeless, Prestige, Timeworn and Velocity, together with a checkered flag, return on shoulders, sleeves and legs. Bib shorts, long sleeve jersey, gilet, arm warmers and socks complete the set. Photography by Giacomo Riccardi.',
+    cover: img('VISIONE TELAIO KIT 01/kit-01.webp'),
+    images: [
+      img('VISIONE TELAIO KIT 01/kit-01.webp'),
+      img('VISIONE TELAIO KIT 01/kit-02.webp'),
+      img('VISIONE TELAIO KIT 01/kit-03.webp'),
+      img('VISIONE TELAIO KIT 01/kit-04.webp'),
+      img('VISIONE TELAIO KIT 01/kit-05.webp'),
+      img('VISIONE TELAIO KIT 01/kit-06.webp'),
+      img('VISIONE TELAIO KIT 01/kit-07.webp'),
+      img('VISIONE TELAIO KIT 01/kit-08.webp'),
+      img('VISIONE TELAIO KIT 01/kit-09.webp'),
+      img('VISIONE TELAIO KIT 01/kit-10.webp'),
+      img('VISIONE TELAIO KIT 01/kit-11.webp'),
+      img('VISIONE TELAIO KIT 01/kit-12.webp'),
+      img('VISIONE TELAIO KIT 01/kit-13.webp'),
+      img('VISIONE TELAIO KIT 01/kit-14.webp'),
+      img('VISIONE TELAIO KIT 01/kit-15.webp'),
+      img('VISIONE TELAIO KIT 01/kit-16.webp'),
     ]
   },
   {
@@ -674,6 +675,7 @@ function buildIndex() {
       item.dataset.projectId = p.id;
       const vid = document.createElement('video');
       vid.src = src;
+      if (p.videoPoster) vid.poster = p.videoPoster;
       vid.preload = 'metadata';
       vid.loop = true;
       vid.muted = true;
