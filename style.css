@@ -663,8 +663,8 @@ img.project-thumb[src$=".svg"] { max-width: 200px; object-fit: contain; object-p
   line-height: 1.45;
   white-space: normal;
   overflow-wrap: break-word;
-  hyphens: auto;
-  -webkit-hyphens: auto;
+  hyphens: none;
+  -webkit-hyphens: none;
 }
 
 .project-meta-section {
