@@ -356,7 +356,7 @@ const PROJECTS = [
     year: '2026',
     lang: 'ENG',
     mapX: 22, mapY: 50, mapZ: 88,
-    description: '',
+    description: 'HOLY CITY is a fanzine designed for Stupido Studio. Photography by Fabio Germinario. Design and layout by Samuele Murru.',
     cover: img('HOLY CITY/Foto scan holy city/Foto scan holy city.webp'),
     images: [
       img('HOLY CITY/Foto scan holy city/Foto scan holy city.webp'),
